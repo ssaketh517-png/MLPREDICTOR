@@ -520,8 +520,15 @@
   {
     "date": "2026-12-02",
     "predicted": -0.1842,
+    "actual": 0.9401,
+    "correctDirection": false,
+    "loggedAt": "2026-12-02T11:01:08.197Z"
+  },
+  {
+    "date": "2026-12-03",
+    "predicted": -0.1779,
     "actual": null,
     "correctDirection": null,
-    "loggedAt": "2026-12-02T11:01:08.197Z"
+    "loggedAt": "2026-12-03T11:01:07.964Z"
   }
 ]
