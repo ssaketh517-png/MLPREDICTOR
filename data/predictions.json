@@ -534,8 +534,15 @@
   {
     "date": "2026-12-04",
     "predicted": -0.059,
+    "actual": 0.2869,
+    "correctDirection": false,
+    "loggedAt": "2026-12-04T11:01:07.961Z"
+  },
+  {
+    "date": "2026-12-07",
+    "predicted": -0.0194,
     "actual": null,
     "correctDirection": null,
-    "loggedAt": "2026-12-04T11:01:07.961Z"
+    "loggedAt": "2026-12-07T11:01:08.060Z"
   }
 ]
